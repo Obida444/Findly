@@ -28,4 +28,3 @@ jobs:
         with:
           name: Findly-debug-apk
           path: app/build/outputs/apk/debug/*.apk
-```[cite: 8, 13]
