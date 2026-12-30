@@ -77,6 +77,10 @@ English
 
 Findly is free to use. If you find it helpful and would like to support development, a PayPal / Buy Me a Coffee link will be added here soon!
 
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
+
 <div align="right">
 <table><td>
 <a href="#findly">👆 Scroll to top</a>
