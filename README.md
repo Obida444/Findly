@@ -1,52 +1,56 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable/findly_app_icon_1798650822327.jpg" alt="Findly Logo" width="120" style="border-radius: 28px;" />
+<img src="app/src/main/res/drawable/findly_app_icon_1798650822327.jpg" width="140" height="140" alt="Findly Logo" />
 
 # Findly
 
-**Search smarter. Find faster.**
+### Search smarter. Find faster.
 
-**English** | [العربية](#العربية)
+English
+&nbsp;&nbsp;|&nbsp;&nbsp;
+<a href="#العربية">العربية</a>
 
-<p>
-  <a href="https://github.com/Obida444/Findly/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Obida444/Findly?label=Release&color=6C7AE0" alt="Latest Release" />
-  </a>
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Platform: Android" />
-  <a href="https://github.com/Obida444/Findly/releases">
-    <img src="https://img.shields.io/github/downloads/Obida444/Findly/total?label=Downloads&color=9FA8DA" alt="Downloads" />
-  </a>
-</p>
+<br>
+
+[![Latest Release](https://img.shields.io/github/v/release/Obida444/Findly?color=6C7AE0&label=Release&logo=github)](https://github.com/Obida444/Findly/releases/latest)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
+[![Downloads](https://img.shields.io/github/downloads/Obida444/Findly/total?label=Downloads&logo=github&color=9FA8DA)](https://github.com/Obida444/Findly/releases)
 
 </div>
 
----
+## 📱 Screenshots
 
-## Screenshots
+<div align="center">
+<div>
+<img src="public/assets/aistudio/screenshot_1_bbc1d2bb.png" width="30%" alt="Findly Home Screen" />
+<img src="public/assets/aistudio/screenshot_2_f76e471d.png" width="30%" alt="Findly Query Builder" />
+</div>
+</div>
 
-<p align="center">
-  <img src="public/assets/aistudio/screenshot_1_bbc1d2bb.png" alt="Findly Home Screen" width="260" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="public/assets/aistudio/screenshot_2_f76e471d.png" alt="Findly Query Builder" width="260" />
-</p>
+<br>
 
----
+## 📖 Features
 
-## Overview
+- **Offline-first & privacy-focused** — build advanced search queries without memorizing search operators.
+- **Quick Starts** — one-tap presets (*PDF Guides*, *Office Docs*, *Data & Sheets*).
+- **File Formats** — pill chips for Documents (`PDF`, `DOC`, `DOCX`, `TXT`), Data & Slides (`XLS`, `XLSX`, `CSV`, `PPT`, `PPTX`), Apps & Archives (`ZIP`, `RAR`, `EXE`, `MSI`), Media (`JPG`, `PNG`), plus custom extensions.
+- **Query Refinement** — website filter, exact phrase, exclude words, and collapsible advanced filters.
+- **Multi-Engine Support** — switch between **Google**, **Bing**, and **DuckDuckGo**.
+- **Quick Actions** — copy, edit, reset, and launch directly in your preferred browser.
+- **Themes & Languages** — System, Light, and OLED Dark Mode with **English** and **العربية** support.
 
-**Findly** is an offline-first, privacy-focused Android app that helps you build advanced search queries without memorizing search operators. Pick your file formats, apply exact/exclude/domain filters, and launch your query directly in your browser.
+## ⬇️ Download
 
-### Features
-- **Quick Starts:** One-tap presets (*PDF Guides*, *Office Docs*, *Data & Sheets*)
-- **File Formats:** Pill chips for Documents (`PDF`, `DOC`, `DOCX`, `TXT`), Data & Slides (`XLS`, `XLSX`, `CSV`, `PPT`, `PPTX`), Apps & Archives (`ZIP`, `RAR`, `EXE`, `MSI`), Media (`JPG`, `PNG`), plus custom extensions
-- **Query Refinement:** Website filter, exact phrase, exclude words, and advanced filters
-- **Multi-Engine Support:** Switch between **Google**, **Bing**, and **DuckDuckGo**
-- **Quick Actions:** Copy, edit, reset, and open directly in your preferred browser
-- **Themes & Languages:** System, Light, and OLED Dark Mode with **English** and **العربية** support
+- Download the latest APK from [GitHub Releases](https://github.com/Obida444/Findly/releases/latest).
 
-## Download
+## 💬 Contact
 
-Get the latest APK from the [Releases](https://github.com/Obida444/Findly/releases/latest) page.
+- **Telegram Account:** *Coming soon*
+- **Telegram Channel:** *Coming soon*
+
+## 💖 Sponsors
+
+Findly is free to use. If you find it helpful and would like to support development, a PayPal / Buy Me a Coffee link will be added here soon!
 
 ---
 
@@ -58,21 +62,25 @@ Get the latest APK from the [Releases](https://github.com/Obida444/Findly/releas
 
 تطبيق أندرويد يعمل بدون إنترنت ويركّز على الخصوصية، يساعدك على إنشاء استعلامات بحث متقدمة بسهولة دون الحاجة لحفظ أوامر البحث.
 
-### المميزات
-- **بدايات سريعة:** قوالب جاهزة بضغطة واحدة (أدلة PDF، مستندات أوفيس، البيانات والجداول)
-- **صيغ الملفات:** اختيار سريع لصيغ المستندات، الجداول والعروض التقديمية، الملفات المضغوطة والبرامج، والصور مع إمكانية إضافة صيغة مخصصة
-- **تصفية دقيقة:** تحديد الموقع، العبارة المطابقة، استبعاد الكلمات، وفلاتر متقدمة
-- **دعم عدة محركات:** التبديل بين **Google** و **Bing** و **DuckDuckGo**
-- **مظاهر ولغات:** الوضع الفاتح والداكن مع دعم **العربية** و **English**
+### 📖 المميزات
+- **بدايات سريعة:** قوالب جاهزة بضغطة واحدة (أدلة PDF، مستندات أوفيس، البيانات والجداول).
+- **صيغ الملفات:** اختيار سريع لصيغ المستندات، الجداول والعروض التقديمية، الملفات المضغوطة والبرامج، والصور مع إمكانية إضافة صيغة مخصصة.
+- **تصفية دقيقة:** تحديد الموقع، العبارة المطابقة، استبعاد الكلمات، وفلاتر متقدمة.
+- **دعم عدة محركات:** التبديل بين **Google** و **Bing** و **DuckDuckGo**.
+- **مظاهر ولغات:** الوضع الفاتح والداكن مع دعم **العربية** و **English**.
 
-### التحميل
-يمكنك تحميل أحدث إصدار (APK) من صفحة [الإصدارات](https://github.com/Obida444/Findly/releases/latest).
+### ⬇️ التحميل
+- يمكنك تحميل أحدث إصدار (APK) من صفحة [الإصدارات](https://github.com/Obida444/Findly/releases/latest).
 
 </div>
-```[cite: 1, 10]
 
-4. Click the green **Commit changes...** button in the top-right, then confirm **Commit changes**.
+<div align="right">
+<table><td>
+<a href="#start-of-content">👆 Scroll to top</a>
+</td></table>
+</div>
+```[cite: 1, 10, 28]
 
-**Verification:** Back on `Obida444/Findly`, your new **Findly** logo, title, **`English | العربية`** link, badges, and side-by-side screenshots will render right below your files.
+4. Click **Commit changes...** → **Commit changes**.
 
-Let me know once it's saved (or if any image looks off so we can adjust it).
+*(Whenever you're ready, send me your Telegram links and I'll drop them right into the Contact section.)*
