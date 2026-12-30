@@ -43,15 +43,6 @@ English
 
 - Download the latest APK from [GitHub Releases](https://github.com/Obida444/Findly/releases/latest).
 
-## 💬 Contact
-
-- **Telegram Account:** *Coming soon*
-- **Telegram Channel:** *Coming soon*
-
-## 💖 Sponsors
-
-Findly is free to use. If you find it helpful and would like to support development, a PayPal / Buy Me a Coffee link will be added here soon!
-
 ---
 
 <div dir="rtl" id="العربية">
@@ -74,13 +65,18 @@ Findly is free to use. If you find it helpful and would like to support developm
 
 </div>
 
+---
+
+## 💬 Contact
+
+- **Instagram:** [@obida__xx](https://www.instagram.com/obida__xx/)
+
+## 💖 Sponsors
+
+Findly is free to use. If you find it helpful and would like to support development, a PayPal / Buy Me a Coffee link will be added here soon!
+
 <div align="right">
 <table><td>
-<a href="#start-of-content">👆 Scroll to top</a>
+<a href="#findly">👆 Scroll to top</a>
 </td></table>
 </div>
-```[cite: 1, 10, 28]
-
-4. Click **Commit changes...** → **Commit changes**.
-
-*(Whenever you're ready, send me your Telegram links and I'll drop them right into the Contact section.)*
