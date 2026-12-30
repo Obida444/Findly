@@ -1,0 +1,71 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Theme-invariant brand mark colors — identical in Light and Dark modes
+val FindlyBrandIndigo = Color(0xFF5759DB)
+val FindlyBrandIconForeground = Color(0xFFFFFFFF)
+
+// Light mode palette — exact layered neutral hierarchy for crisp separation
+val FindlyLightBackground = Color(0xFFECEEF2)
+val FindlyLightSurface = Color(0xFFF9FAFC)
+val FindlyLightSurfaceVariant = Color(0xFFE2E5ED)
+val FindlyLightInputSurface = Color(0xFFF0F1F5)
+val FindlyLightInputBorder = Color(0xFFD0D4DE)
+val FindlyLightChipSurface = Color(0xFFF7F8FA)
+val FindlyLightChipBorder = Color(0xFFD0D4DE)
+val FindlyLightDivider = Color(0xFFDCE0E8)
+val FindlyLightPrimary = Color(0xFF5759DB)
+val FindlyLightPrimaryContainer = Color(0xFFE6E8FC)
+val FindlyLightPrimaryContainerBorder = Color(0xFFBDC2F2)
+val FindlyLightOnPrimaryContainer = Color(0xFF3638B0)
+val FindlyLightSecondary = Color(0xFF1D8F77)
+val FindlyLightSecondaryContainer = Color(0xFFD9F2EC)
+val FindlyLightOnSecondaryContainer = Color(0xFF0C5747)
+val FindlyLightOnSurface = Color(0xFF24252B)
+val FindlyLightOnSurfaceVariant = Color(0xFF686C78)
+val FindlyLightOutline = Color(0xFFBFC4D1)
+val FindlyLightOutlineVariant = Color(0xFFD0D4DE)
+val FindlyLightError = Color(0xFFDC2626)
+val FindlyLightErrorContainer = Color(0xFFFEE2E2)
+val FindlyLightOnErrorContainer = Color(0xFF991B1B)
+
+// Dark mode palette — preserved intact
+val FindlyDarkBackground = Color(0xFF08080A)
+val FindlyDarkSurface = Color(0xFF1C1C1E)
+val FindlyDarkSurfaceVariant = Color(0xFF2C2C2E)
+val FindlyDarkInputSurface = Color(0xFF121214)
+val FindlyDarkInputBorder = Color(0xFF38383C)
+val FindlyDarkChipSurface = Color(0xFF2C2C2E)
+val FindlyDarkChipBorder = Color(0xFF3F3F46)
+val FindlyDarkDivider = Color(0xFF2E2E34)
+val FindlyDarkPrimary = Color(0xFF9FA8DA)
+val FindlyDarkOnPrimary = Color(0xFF12142B)
+val FindlyDarkPrimaryContainer = Color(0xFF343A5F)
+val FindlyDarkPrimaryContainerBorder = Color(0xFF4B5282)
+val FindlyDarkOnPrimaryContainer = Color(0xFFE4E7FF)
+val FindlyDarkSecondary = Color(0xFF4FD1B5)
+val FindlyDarkOnSecondary = Color(0xFF062C24)
+val FindlyDarkSecondaryContainer = Color(0xFF173A33)
+val FindlyDarkOnSecondaryContainer = Color(0xFFB3F0E2)
+val FindlyDarkOnSurface = Color(0xFFFFFFFF)
+val FindlyDarkOnSurfaceVariant = Color(0xFF98989F)
+val FindlyDarkOutline = Color(0xFF48484E)
+val FindlyDarkOutlineVariant = Color(0xFF2F2F34)
+val FindlyDarkError = Color(0xFFF87171)
+val FindlyDarkErrorContainer = Color(0xFF451D1D)
+val FindlyDarkOnErrorContainer = Color(0xFFFECACA)
+
+// Semantic status / syntax highlighting colors
+val FindlyLightWarningBg = Color(0xFFFEF3C7)
+val FindlyLightWarningFg = Color(0xFF92400E)
+val FindlyDarkWarningBg = Color(0xFF3A311A)
+val FindlyDarkWarningFg = Color(0xFFFCD34D)
+
+val FindlyLightInfoBg = Color(0xFFE6E8FC)
+val FindlyLightInfoFg = Color(0xFF3638B0)
+val FindlyDarkInfoBg = Color(0xFF2A2F4D)
+val FindlyDarkInfoFg = Color(0xFFC5CBFF)
+
+val FindlyLightExclude = Color(0xFFC2410C)
+val FindlyDarkExclude = Color(0xFFFB923C)

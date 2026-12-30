@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <!-- Rounded Indigo squircle centered safely inside the 160dp circular mask -->
+    <path
+        android:fillColor="#5759DB"
+        android:pathData="M112,86H176A26,26 0,0 1,202 112V176A26,26 0,0 1,176 202H112A26,26 0,0 1,86 176V112A26,26 0,0 1,112 86Z" />
+    <!-- Subtle inner lens/filter icon scaled cleanly inside the squircle -->
+    <group
+        android:translateX="108"
+        android:translateY="108"
+        android:scaleX="3"
+        android:scaleY="3">
+        <!-- Magnifying glass ring -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M10.5,4.2A6.3,6.3 0,1 1,10.5 16.8A6.3,6.3 0,1 1,10.5 4.2Z"
+            android:strokeWidth="2.1"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <!-- Handle -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M15.1,15.1L19.8,19.8"
+            android:strokeWidth="2.3"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round" />
+        <!-- Subtle filter bars inside lens -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M7.6,8.4H13.4M7.6,10.5H13.4M7.6,12.6H13.4"
+            android:strokeWidth="1.25"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M11.6,7.6a0.8,0.8 0,1 0,0 1.6a0.8,0.8 0,1 0,0 -1.6zM9.4,9.7a0.8,0.8 0,1 0,0 1.6a0.8,0.8 0,1 0,0 -1.6zM11.2,11.8a0.8,0.8 0,1 0,0 1.6a0.8,0.8 0,1 0,0 -1.6z" />
+    </group>
+</vector>

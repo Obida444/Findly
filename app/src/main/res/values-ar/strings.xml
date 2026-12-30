@@ -1,0 +1,169 @@
+<resources>
+    <string name="app_name">Findly</string>
+    <string name="app_tagline">ابحث بذكاء. اعثر بسرعة.</string>
+    <string name="splash_initializing">جارٍ تهيئة Findly…</string>
+    <string name="cd_findly_logo">شعار Findly</string>
+    <string name="cd_open_settings">فتح الإعدادات</string>
+    <string name="cd_navigate_back">العودة</string>
+    <string name="cd_clear_input">مسح الحقل</string>
+    <string name="cd_remove_format">إزالة صيغة %1$s</string>
+    <string name="cd_toggle_advanced">إظهار أو إخفاء عوامل التصفية المتقدمة</string>
+
+    <!-- Main builder sections -->
+    <string name="section_topic_title">عمّ تبحث؟</string>
+    <string name="section_topic_placeholder">مثال: example.com</string>
+    <string name="section_presets_label">خيارات سريعة</string>
+    <string name="formats_selected_count">تم تحديد %1$d</string>
+
+    <string name="preset_pdf_guides">أدلة PDF</string>
+    <string name="preset_office_docs">مستندات مكتبية</string>
+    <string name="preset_data_sheets">بيانات وجداول</string>
+    <string name="preset_slides">عروض تقديمية</string>
+    <string name="preset_installers">مثبّتات برامج</string>
+    <string name="preset_archives">ملفات مضغوطة</string>
+
+    <string name="section_formats_title">صيغ الملفات</string>
+    <string name="section_formats_subtitle">اختر صيغة أو أكثر، أو أضف امتدادًا مخصصًا.</string>
+    <string name="format_group_documents">المستندات</string>
+    <string name="format_group_data_slides">البيانات والعروض</string>
+    <string name="format_group_apps_archives">التطبيقات والأرشيف</string>
+    <string name="format_group_media">الوسائط</string>
+    <string name="custom_extension_label">امتداد مخصص</string>
+    <string name="custom_extension_placeholder">مثال: md, epub, html</string>
+    <string name="custom_extension_add">إضافة</string>
+
+    <string name="section_website_title">تصفية الموقع</string>
+    <string name="section_website_subtitle">حصر النتائج في نطاق محدد.</string>
+    <string name="section_website_placeholder">مثال: example.org</string>
+
+    <string name="section_exact_phrase_title">عبارة مطابقة</string>
+    <string name="section_exact_phrase_subtitle">مطابقة الكلمات بهذا الترتيب تمامًا.</string>
+    <string name="section_exact_phrase_placeholder">مثال: تقرير سنوي</string>
+
+    <string name="section_exclude_title">استبعاد كلمات</string>
+    <string name="section_exclude_subtitle">افصل بينها بمسافات أو فواصل.</string>
+    <string name="section_exclude_placeholder">مثال: مسودة، قالب</string>
+
+    <string name="section_advanced_title">عوامل تصفية متقدمة</string>
+    <string name="section_advanced_subtitle">العنوان، الرابط، النص، البدائل والتواريخ</string>
+
+    <string name="adv_intitle_label">عنوان الصفحة</string>
+    <string name="adv_intitle_helper">مطابقة الكلمات داخل عنوان الصفحة.</string>
+    <string name="adv_intitle_placeholder">مثال: دليل المستخدم</string>
+
+    <string name="adv_inurl_label">رابط الصفحة</string>
+    <string name="adv_inurl_helper">مطابقة الكلمات داخل عنوان الرابط.</string>
+    <string name="adv_inurl_placeholder">مثال: docs</string>
+
+    <string name="adv_intext_label">محتوى الصفحة</string>
+    <string name="adv_intext_helper">مطابقة الكلمات داخل نص الصفحة.</string>
+    <string name="adv_intext_placeholder">مثال: ملخص</string>
+
+    <string name="adv_or_label">كلمات بديلة</string>
+    <string name="adv_or_helper">مطابقة أي كلمة من هذه الكلمات.</string>
+    <string name="adv_or_placeholder">مثال: دليل، كتيب</string>
+
+    <string name="adv_date_label">النطاق الزمني</string>
+    <string name="adv_date_helper">تصفية النتائج حسب تاريخ النشر.</string>
+    <string name="adv_after_date">بعد</string>
+    <string name="adv_before_date">قبل</string>
+    <string name="adv_pick_date">اختر تاريخًا</string>
+    <string name="adv_date_manual_hint">محفوظ لمحرك Google. في %1$s يمكنك تصفية التواريخ مباشرة من صفحة النتائج.</string>
+
+    <!-- Generated query card -->
+    <string name="query_card_title">الاستعلام المُنشأ</string>
+    <string name="query_card_empty_title">جاهز للبحث</string>
+    <string name="query_card_empty_body">أضف كلمة مفتاحية أو اختر عامل تصفية لإنشاء استعلامك.</string>
+    <string name="query_manual_badge">تعديل يدوي</string>
+    <string name="query_manual_hint">عدّل الاستعلام قبل النسخ أو البحث.</string>
+    <string name="query_manual_engine_warning">لا تتم مواءمة التعديلات اليدوية تلقائيًا مع %1$s. راجع المعاملات قبل البحث.</string>
+    <string name="query_manual_done">تم</string>
+    <string name="query_restore_auto">استعادة التوليد التلقائي</string>
+    <string name="query_bing_term_count">~%1$d / 10 مصطلحات (تقديري)</string>
+
+    <string name="action_copy">نسخ</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_reset">إعادة تعيين</string>
+    <string name="action_search">بحث عبر %1$s</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_search_anyway">متابعة البحث</string>
+    <string name="action_ok">موافق</string>
+
+    <!-- Confirm dialog -->
+    <string name="confirm_omitted_title">بعض عوامل التصفية لن تُطبّق</string>
+    <string name="confirm_omitted_body">لا يدعم %1$s عوامل التصفية التالية، لذلك ستُستبعد من هذا البحث مع بقائها محفوظة.</string>
+
+    <!-- Compatibility notices -->
+    <string name="notice_google_or_unverified">معامل OR غير مدرج في صفحة مساعدة تحسين البحث الأساسية في Google؛ لذا قد لا يكون السلوك المنطقي الصارم مضمونًا.</string>
+    <string name="notice_ddg_or_alt_unsupported">الكلمات البديلة عبر OR (%1$s) محفوظة ولكنها غير مطبّقة في %2$s.</string>
+    <string name="notice_google_intitle_unverified">المعامل intitle: غير مدرج في صفحة مساعدة تحسين البحث الأساسية في Google؛ وقد تختلف النتائج.</string>
+    <string name="notice_bing_intitle_multi">يوثق Bing مصطلحًا واحدًا لكل معامل intitle:؛ قد تكون مطابقة العبارات متعددة الكلمات مرنة.</string>
+    <string name="notice_google_inurl_unverified">المعامل inurl: غير مدرج في صفحة مساعدة تحسين البحث الأساسية في Google؛ وقد تختلف النتائج.</string>
+    <string name="notice_inurl_unsupported">عامل تصفية الرابط \"%1$s\" محفوظ لكنه غير مطبّق في %2$s (المعامل url: في Bing لا يكافئ inurl:).</string>
+    <string name="notice_bing_intext_adapted">تم تحويل intext: إلى المعامل المكافئ الموثق في Bing وهو inbody:.</string>
+    <string name="notice_google_intext_unverified">المعامل intext: غير مدرج في صفحة مساعدة تحسين البحث الأساسية في Google؛ وقد تختلف النتائج.</string>
+    <string name="notice_intext_unsupported">عامل محتوى الصفحة \"%1$s\" محفوظ لكنه غير مطبّق في %2$s.</string>
+    <string name="notice_date_unsupported">عامل التاريخ (%1$s) محفوظ لكنه غير مطبّق في %2$s. يرجى تصفية التواريخ يدويًا في صفحة النتائج.</string>
+    <string name="notice_bing_term_warning">العدد التقديري ~%1$d مصطلحًا — يتجاوز غالبًا حد 10 مصطلحات الموثق في Bing وقد تُتجاهل العوامل الأخيرة.</string>
+    <string name="notice_bing_term_caution">الاستعلام قريب من حد 10 مصطلحات الموثق في Bing (~%1$d مصطلح تقديري، %2$d كلمة). قواعد العد الدقيقة غير منشورة.</string>
+    <string name="notice_ddg_syntax_general">يشير DuckDuckGo إلى أن المعاملات المتقدمة تختلف باختلاف المصادر وقد يعرض نتائج ذات صلة عند عدم وجود تطابق.</string>
+    <string name="notice_ddg_ext_unsupported">صيغ الملفات %1$s محفوظة لكنها غير مطبّقة في DuckDuckGo.</string>
+    <string name="notice_ddg_multi_doc_unsupported">تحديد عدة صيغ مستندات (%1$s) محفوظ لكنه غير مطبّق في DuckDuckGo لعدم دعم تجميع OR هنا.</string>
+    <string name="notice_non_doc_unverified">قد لا تتم فهرسة الصيغ غير المستندية (%1$s) بشكل متسق في %2$s.</string>
+
+    <!-- Omitted filter labels & reasons -->
+    <string name="omitted_label_or_alt">الكلمات البديلة (OR)</string>
+    <string name="omitted_reason_or_alt">تجميع OR غير مضمون عبر مصادر %1$s.</string>
+    <string name="omitted_label_inurl">تصفية الرابط (inurl:)</string>
+    <string name="omitted_reason_inurl">لا يوفر %1$s معاملًا مكافئًا للبحث الجزئي داخل الرابط (url: في Bing لا يكافئ inurl:).</string>
+    <string name="omitted_label_intext">محتوى الصفحة (intext:)</string>
+    <string name="omitted_reason_intext">لا يوثق %1$s معاملًا مكافئًا لـ intext: أو inbody:.</string>
+    <string name="omitted_label_date">النطاق الزمني</string>
+    <string name="omitted_reason_date">لا يوثق %1$s المعاملين before:/after:. صفِّ التواريخ من صفحة النتائج.</string>
+    <string name="omitted_label_filetype_other">صيغ ملفات غير مدعومة</string>
+    <string name="omitted_reason_filetype_other">يوثق DuckDuckGo المعامل filetype: لصيغ المستندات الأساسية فقط (pdf, doc, docx, xls, xlsx, ppt, pptx, html).</string>
+    <string name="omitted_label_multi_doc">عدة صيغ مستندات (OR)</string>
+    <string name="omitted_reason_multi_doc">لا يضمن DuckDuckGo تجميع OR لعدة معاملات filetype:. اختر صيغة واحدة أو انتقل إلى Google أو Bing.</string>
+
+    <!-- Feedback messages -->
+    <string name="msg_copied">تم نسخ الاستعلام إلى الحافظة</string>
+    <string name="msg_reset">تم مسح عوامل التصفية</string>
+    <string name="msg_no_browser">لم يُعثر على متصفح لفتح البحث.</string>
+    <string name="error_empty_query">أضف كلمة مفتاحية أو عامل تصفية قبل البحث.</string>
+    <string name="error_invalid_domain">أدخل نطاقًا صحيحًا، مثال: example.org.</string>
+    <string name="error_invalid_extension">استخدم من 1 إلى 10 أحرف أو أرقام لاتينية، مثال: pdf أو epub.</string>
+    <string name="error_date_order">يجب أن يكون تاريخ البداية قبل تاريخ النهاية أو مطابقًا له.</string>
+    <string name="error_check_inputs">يرجى التحقق من المدخلات.</string>
+
+    <!-- Search engines -->
+    <string name="engine_google">Google</string>
+    <string name="engine_bing">Bing</string>
+    <string name="engine_bing_full">Microsoft Bing</string>
+    <string name="engine_duckduckgo">DuckDuckGo</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_language">اللغة</string>
+    <string name="settings_language_system">لغة النظام</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_arabic">العربية</string>
+
+    <string name="settings_section_search">إعدادات البحث</string>
+    <string name="settings_default_engine_title">محرك البحث الافتراضي</string>
+    <string name="settings_default_engine_subtitle">يُختار تلقائيًا عند فتح التطبيق</string>
+    <string name="settings_browser_title">المتصفح المفضّل</string>
+    <string name="settings_browser_chrome">تفضيل Google Chrome</string>
+    <string name="settings_browser_chrome_desc">يستخدم المتصفح الافتراضي إذا لم يكن Chrome متاحًا.</string>
+    <string name="settings_browser_system">متصفح النظام الافتراضي</string>
+    <string name="settings_browser_system_desc">يفتح البحث بالمتصفح الافتراضي أو قائمة الاختيار.</string>
+
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+
+    <string name="settings_section_about">عن Findly</string>
+    <string name="settings_about_tagline">ابحث بذكاء. اعثر بسرعة.</string>
+    <string name="settings_about_privacy">تُنشأ الاستعلامات محليًا على جهازك دون حساب أو تحليلات أو تتبّع. عند الضغط على بحث يُفتح المحرك المحدد في متصفح خارجي.</string>
+    <string name="settings_version_label">الإصدار</string>
+</resources>

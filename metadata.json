@@ -1,0 +1,6 @@
+{
+  "name": "Findly",
+  "description": "Search smarter. Find faster. A privacy-first native Android advanced search query builder for Google, Bing, and DuckDuckGo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

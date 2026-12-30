@@ -1,0 +1,169 @@
+<resources>
+    <string name="app_name">Findly</string>
+    <string name="app_tagline">Search smarter. Find faster.</string>
+    <string name="splash_initializing">Initializing Findly…</string>
+    <string name="cd_findly_logo">Findly logo</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_clear_input">Clear field</string>
+    <string name="cd_remove_format">Remove %1$s format</string>
+    <string name="cd_toggle_advanced">Toggle advanced filters</string>
+
+    <!-- Main builder sections -->
+    <string name="section_topic_title">What are you looking for?</string>
+    <string name="section_topic_placeholder">e.g. example.com</string>
+    <string name="section_presets_label">Quick starts</string>
+    <string name="formats_selected_count">%1$d selected</string>
+
+    <string name="preset_pdf_guides">PDF Guides</string>
+    <string name="preset_office_docs">Office Docs</string>
+    <string name="preset_data_sheets">Data &amp; Sheets</string>
+    <string name="preset_slides">Slides</string>
+    <string name="preset_installers">Installers</string>
+    <string name="preset_archives">Archives</string>
+
+    <string name="section_formats_title">File formats</string>
+    <string name="section_formats_subtitle">Select one or more formats, or add a custom extension.</string>
+    <string name="format_group_documents">Documents</string>
+    <string name="format_group_data_slides">Data &amp; Slides</string>
+    <string name="format_group_apps_archives">Apps &amp; Archives</string>
+    <string name="format_group_media">Media</string>
+    <string name="custom_extension_label">Custom extension</string>
+    <string name="custom_extension_placeholder">e.g. md, epub, html</string>
+    <string name="custom_extension_add">Add</string>
+
+    <string name="section_website_title">Website filter</string>
+    <string name="section_website_subtitle">Limit results to a specific domain.</string>
+    <string name="section_website_placeholder">e.g. example.org</string>
+
+    <string name="section_exact_phrase_title">Exact phrase</string>
+    <string name="section_exact_phrase_subtitle">Match words in this exact order.</string>
+    <string name="section_exact_phrase_placeholder">e.g. annual report</string>
+
+    <string name="section_exclude_title">Exclude words</string>
+    <string name="section_exclude_subtitle">Separated by spaces or commas.</string>
+    <string name="section_exclude_placeholder">e.g. draft, template</string>
+
+    <string name="section_advanced_title">Advanced filters</string>
+    <string name="section_advanced_subtitle">Title, URL, body text, alternatives &amp; dates</string>
+
+    <string name="adv_intitle_label">Page title</string>
+    <string name="adv_intitle_helper">Match words in the page headline.</string>
+    <string name="adv_intitle_placeholder">e.g. user guide</string>
+
+    <string name="adv_inurl_label">Page URL</string>
+    <string name="adv_inurl_helper">Match words in the web address.</string>
+    <string name="adv_inurl_placeholder">e.g. docs</string>
+
+    <string name="adv_intext_label">Page text</string>
+    <string name="adv_intext_helper">Match words in the page body.</string>
+    <string name="adv_intext_placeholder">e.g. summary</string>
+
+    <string name="adv_or_label">Alternative terms</string>
+    <string name="adv_or_helper">Match any of these words.</string>
+    <string name="adv_or_placeholder">e.g. guide, manual</string>
+
+    <string name="adv_date_label">Date range</string>
+    <string name="adv_date_helper">Filter by publish date.</string>
+    <string name="adv_after_date">After</string>
+    <string name="adv_before_date">Before</string>
+    <string name="adv_pick_date">Select date</string>
+    <string name="adv_date_manual_hint">Saved for Google. On %1$s, filter dates on the results page.</string>
+
+    <!-- Generated query card -->
+    <string name="query_card_title">Generated query</string>
+    <string name="query_card_empty_title">Ready to search</string>
+    <string name="query_card_empty_body">Add a keyword or select a filter to build your query.</string>
+    <string name="query_manual_badge">Manual edit</string>
+    <string name="query_manual_hint">Edit query before copying or searching.</string>
+    <string name="query_manual_engine_warning">Manual edits aren\'t auto-adapted for %1$s. Review operators before searching.</string>
+    <string name="query_manual_done">Done</string>
+    <string name="query_restore_auto">Restore auto-generated</string>
+    <string name="query_bing_term_count">~%1$d / 10 terms (est.)</string>
+
+    <string name="action_copy">Copy</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_search">Search on %1$s</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_search_anyway">Search anyway</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Confirm dialog -->
+    <string name="confirm_omitted_title">Some filters aren\'t applied</string>
+    <string name="confirm_omitted_body">%1$s doesn\'t support these filters, so they\'ll be omitted from this search. Your selections stay saved.</string>
+
+    <!-- Compatibility notices -->
+    <string name="notice_google_or_unverified">OR grouping isn\'t listed in Google\'s current primary Refine web searches help page; strict boolean behavior isn\'t guaranteed.</string>
+    <string name="notice_ddg_or_alt_unsupported">Alternative OR terms (%1$s) are saved but not applied on %2$s.</string>
+    <string name="notice_google_intitle_unverified">intitle: isn\'t listed on Google\'s primary Refine web searches page; results may vary.</string>
+    <string name="notice_bing_intitle_multi">Bing documents one term per intitle: operator; multi-word titles may match loosely.</string>
+    <string name="notice_google_inurl_unverified">inurl: isn\'t listed on Google\'s primary Refine web searches page; results may vary.</string>
+    <string name="notice_inurl_unsupported">URL filter \"%1$s\" is saved but not applied on %2$s (inurl: is not equivalent to Bing\'s url:).</string>
+    <string name="notice_bing_intext_adapted">Converted intext: to Bing\'s documented equivalent inbody: operator.</string>
+    <string name="notice_google_intext_unverified">intext: isn\'t listed on Google\'s primary Refine web searches page; results may vary.</string>
+    <string name="notice_intext_unsupported">Page content filter \"%1$s\" is saved but not applied on %2$s.</string>
+    <string name="notice_date_unsupported">Date filter (%1$s) is saved but not applied on %2$s. Filter dates manually on the results page.</string>
+    <string name="notice_bing_term_warning">Estimated ~%1$d terms — likely exceeds Bing\'s documented 10-term limit. Trailing terms or filters may be ignored.</string>
+    <string name="notice_bing_term_caution">Close to Bing\'s documented 10-term limit (~%1$d est. terms, %2$d words). Exact counting rules aren\'t published.</string>
+    <string name="notice_ddg_syntax_general">DuckDuckGo notes that advanced syntax varies across sources and may fall back to related results.</string>
+    <string name="notice_ddg_ext_unsupported">File format(s) %1$s are saved but not applied on DuckDuckGo.</string>
+    <string name="notice_ddg_multi_doc_unsupported">Multiple document formats (%1$s) are saved but not applied on DuckDuckGo because OR grouping is unsupported here.</string>
+    <string name="notice_non_doc_unverified">Non-document format(s) (%1$s) may be indexed inconsistently on %2$s.</string>
+
+    <!-- Omitted filter labels & reasons -->
+    <string name="omitted_label_or_alt">Alternative terms (OR)</string>
+    <string name="omitted_reason_or_alt">OR grouping isn\'t guaranteed across %1$s\'s sources.</string>
+    <string name="omitted_label_inurl">Page URL filter (inurl:)</string>
+    <string name="omitted_reason_inurl">%1$s has no equivalent substring-in-URL operator (Bing\'s url: is not equivalent to inurl:).</string>
+    <string name="omitted_label_intext">Page text filter (intext:)</string>
+    <string name="omitted_reason_intext">%1$s doesn\'t document an equivalent intext: or inbody: operator.</string>
+    <string name="omitted_label_date">Date range</string>
+    <string name="omitted_reason_date">%1$s doesn\'t document inline before:/after: operators. Filter dates on the results page.</string>
+    <string name="omitted_label_filetype_other">Unsupported file formats</string>
+    <string name="omitted_reason_filetype_other">DuckDuckGo only documents filetype: for core document formats (pdf, doc, docx, xls, xlsx, ppt, pptx, html).</string>
+    <string name="omitted_label_multi_doc">Multiple file formats (OR)</string>
+    <string name="omitted_reason_multi_doc">DuckDuckGo doesn\'t guarantee OR grouping for multiple filetype: filters. Select one format or switch to Google/Bing.</string>
+
+    <!-- Feedback messages -->
+    <string name="msg_copied">Query copied to clipboard</string>
+    <string name="msg_reset">Filters cleared</string>
+    <string name="msg_no_browser">No browser found to open this search.</string>
+    <string name="error_empty_query">Add a keyword or filter before searching.</string>
+    <string name="error_invalid_domain">Enter a valid domain, e.g. example.org.</string>
+    <string name="error_invalid_extension">Use 1–10 letters or numbers, e.g. pdf or epub.</string>
+    <string name="error_date_order">After date must be on or before the Before date.</string>
+    <string name="error_check_inputs">Please check your inputs.</string>
+
+    <!-- Search engines -->
+    <string name="engine_google">Google</string>
+    <string name="engine_bing">Bing</string>
+    <string name="engine_bing_full">Microsoft Bing</string>
+    <string name="engine_duckduckgo">DuckDuckGo</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_language">Language</string>
+    <string name="settings_language_system">System default</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_arabic">العربية</string>
+
+    <string name="settings_section_search">Search defaults</string>
+    <string name="settings_default_engine_title">Default search engine</string>
+    <string name="settings_default_engine_subtitle">Selected on launch</string>
+    <string name="settings_browser_title">Browser preference</string>
+    <string name="settings_browser_chrome">Prefer Google Chrome</string>
+    <string name="settings_browser_chrome_desc">Falls back to your default browser if unavailable.</string>
+    <string name="settings_browser_system">System default browser</string>
+    <string name="settings_browser_system_desc">Uses your default browser or app chooser.</string>
+
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+
+    <string name="settings_section_about">About Findly</string>
+    <string name="settings_about_tagline">Search smarter. Find faster.</string>
+    <string name="settings_about_privacy">Queries are built locally with no account, analytics, or tracking. Searching opens your selected engine in an external browser.</string>
+    <string name="settings_version_label">Version</string>
+</resources>
