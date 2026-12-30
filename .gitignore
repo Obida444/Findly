@@ -1,19 +1,29 @@
+# Temporary & cleanup staging
+_to_delete/
+Findly screenshots/
+
+# Archives & backups
+*.rar
+*.zip
+*.bak
+
+# Loose / temporary screenshots & generated images (final ones live in docs/screenshots/ and docs/branding/)
+/0fb2f8cf-*.png
+/7910658d-*.png
+/Gemini_Generated_Image*
+/image.jpg
+
+# Android / Gradle / IDE
 *.iml
-.gradle
-.kotlin
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+.gradle/
+.kotlin/
 local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
 .env
 debug.keystore
 .android-preview/
