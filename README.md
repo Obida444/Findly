@@ -22,8 +22,10 @@ English
 
 <div align="center">
 <div>
-<img src="public/assets/aistudio/screenshot_1_bbc1d2bb.png" width="30%" alt="Findly Home Screen" />
-<img src="public/assets/aistudio/screenshot_2_f76e471d.png" width="30%" alt="Findly Query Builder" />
+<img src="docs/screenshots/Findly_ENG_Light%20Mode.jpg" width="22%" alt="Findly Light Mode" />
+<img src="docs/screenshots/Findly_ENG_Dark%20Mode.jpg" width="22%" alt="Findly Dark Mode" />
+<img src="docs/screenshots/Findly_Settings_ENG_Light%20Mode.jpg" width="22%" alt="Findly Settings Light Mode" />
+<img src="docs/screenshots/Findly_Settings_ENG_Dark%20Mode.jpg" width="22%" alt="Findly Settings Dark Mode" />
 </div>
 </div>
 
