@@ -45,6 +45,8 @@ English
 
 - Download the latest APK from [GitHub Releases](https://github.com/Obida444/Findly/releases/latest).
 
+> **Note:** Because Findly is distributed directly via GitHub Releases rather than the Google Play Store, Google Play Protect may display *"Play Protect hasn't seen an app from this developer before"*. Simply tap **More details** → **Install anyway** to proceed.
+
 ---
 
 <div dir="rtl" id="العربية">
@@ -64,6 +66,8 @@ English
 
 ### ⬇️ التحميل
 - يمكنك تحميل أحدث إصدار (APK) من صفحة [الإصدارات](https://github.com/Obida444/Findly/releases/latest).
+
+> **ملاحظة:** نظراً لأن تطبيق Findly متوفر عبر GitHub Releases خارج متجر Google Play، قد يعرض Google Play Protect رسالة *"لم يسبق لخدمة Play Protect رؤية تطبيق من هذا المطوّر"*. اضغط ببساطة على **مزيد من التفاصيل (More details)** ← **التثبيت على أي حال (Install anyway)** لإكمال التثبيت.
 
 </div>
 
