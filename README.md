@@ -22,10 +22,10 @@ English
 
 <div align="center">
 <div>
-<img src="docs/screenshots/Findly_ENG_Light%20Mode.jpg" width="22%" alt="Findly Light Mode" />
-<img src="docs/screenshots/Findly_ENG_Dark%20Mode.jpg" width="22%" alt="Findly Dark Mode" />
-<img src="docs/screenshots/Findly_Settings_ENG_Light%20Mode.jpg" width="22%" alt="Findly Settings Light Mode" />
-<img src="docs/screenshots/Findly_Settings_ENG_Dark%20Mode.jpg" width="22%" alt="Findly Settings Dark Mode" />
+<img src="docs/screenshots/Findly_ENG_LightMode.png" width="23%" alt="Findly Light Mode" />
+<img src="docs/screenshots/Findly_ENG_DarkMode.png" width="23%" alt="Findly Dark Mode" />
+<img src="docs/screenshots/Findly_Settings_ENG_LightMode.png" width="23%" alt="Findly Settings Light Mode" />
+<img src="docs/screenshots/Findly_Settings_ENG_DarkMode.png" width="23%" alt="Findly Settings Dark Mode" />
 </div>
 </div>
 
