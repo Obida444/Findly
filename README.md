@@ -18,6 +18,8 @@ English
 
 </div>
 
+<p align="center"><img src="docs/branding/banner.png" alt="Findly Preview Banner" width="100%" /></p>
+
 ## 📱 Screenshots
 
 <div align="center">
