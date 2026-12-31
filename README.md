@@ -35,13 +35,13 @@ English
 
 ## 📖 Features
 
-- **Offline-first & privacy-focused** — build advanced search queries without memorizing search operators.
-- **Quick Starts** — one-tap presets (*PDF Guides*, *Office Docs*, *Data & Sheets*).
-- **File Formats** — pill chips for Documents (`PDF`, `DOC`, `DOCX`, `TXT`), Data & Slides (`XLS`, `XLSX`, `CSV`, `PPT`, `PPTX`), Apps & Archives (`ZIP`, `RAR`, `EXE`, `MSI`), Media (`JPG`, `PNG`), plus custom extensions.
-- **Query Refinement** — website filter, exact phrase, exclude words, and collapsible advanced filters.
-- **Multi-Engine Support** — switch between **Google**, **Bing**, and **DuckDuckGo**.
-- **Quick Actions** — copy, edit, reset, and launch directly in your preferred browser.
-- **Themes & Languages** — System, Light, and OLED Dark Mode with **English** and **العربية** support.
+- **Quick Starts & Keyword Input** — instant one-tap presets (*PDF Guides*, *Office Docs*, *Data & Sheets*, etc.) alongside main keyword search.
+- **One-Tap File Formats & Custom Extensions** — categorized chips for Documents (`PDF`, `DOC`, `DOCX`, `TXT`), Data & Slides (`XLS`, `XLSX`, `CSV`, `PPT`, `PPTX`), Apps & Archives (`ZIP`, `RAR`, `EXE`, `MSI`), Media (`JPG`, `PNG`), plus a Custom extension input (`+ Add` for `md`, `epub`, `html`, etc.).
+- **Core Search Modifiers** — dedicated inputs for **Website filter** (restrict to a domain), **Exact phrase** (match exact word order), and **Exclude words** (filter out unwanted terms).
+- **Advanced Filters** — expandable controls for **Title**, **URL**, **Body text**, **Alternatives (`OR`)**, and **Date ranges**.
+- **Live Generated Query & Engine Switcher** — real-time preview of your exact query string with instant switching between **Google**, **Bing**, and **DuckDuckGo**, plus one-tap **Copy**, **Edit**, and **Reset** buttons before launching.
+- **Customizable Settings & Bilingual UI** — set your **Default search engine** on launch, choose between **Prefer Google Chrome** or your **System default browser**, switch **Appearance** (*System*, *Light*, *Dark*), and toggle **Language** (*System*, *English*, *العربية* with full RTL layout).
+- **100% Offline & Zero Tracking** — works completely locally with no accounts, analytics, or internet permissions required.
 
 ## ⬇️ Download
 
@@ -60,11 +60,13 @@ English
 تطبيق أندرويد يعمل بدون إنترنت ويركّز على الخصوصية، يساعدك على إنشاء استعلامات بحث متقدمة بسهولة دون الحاجة لحفظ أوامر البحث.
 
 ### 📖 المميزات
-- **بدايات سريعة:** قوالب جاهزة بضغطة واحدة (أدلة PDF، مستندات أوفيس، البيانات والجداول).
-- **صيغ الملفات:** اختيار سريع لصيغ المستندات، الجداول والعروض التقديمية، الملفات المضغوطة والبرامج، والصور مع إمكانية إضافة صيغة مخصصة.
-- **تصفية دقيقة:** تحديد الموقع، العبارة المطابقة، استبعاد الكلمات، وفلاتر متقدمة.
-- **دعم عدة محركات:** التبديل بين **Google** و **Bing** و **DuckDuckGo**.
-- **مظاهر ولغات:** الوضع الفاتح والداكن مع دعم **العربية** و **English**.
+- **بدايات سريعة وإدخال الكلمات المفتاحية:** قوالب جاهزة بضغطة واحدة (*أدلة PDF*، *مستندات أوفيس*، *البيانات والجداول*، وغيرها) إلى جانب حقل البحث الرئيسي.
+- **صيغ الملفات بضغطة واحدة والامتدادات المخصصة:** شرائح مصنّفة للمستندات (`PDF`, `DOC`, `DOCX`, `TXT`)، والبيانات والعروض التقديمية (`XLS`, `XLSX`, `CSV`, `PPT`, `PPTX`)، والبرامج والملفات المضغوطة (`ZIP`, `RAR`, `EXE`, `MSI`)، والوسائط (`JPG`, `PNG`)، بالإضافة إلى حقل لإضافة صيغة مخصصة (`+ Add` مثل `md` و`epub` و`html` وغيرها).
+- **أدوات البحث الأساسية:** حقول مخصّصة لتصفية **الموقع** (حصر النتائج في نطاق محدد)، و**العبارة المطابقة** (تطابق نفس ترتيب الكلمات)، و**استبعاد الكلمات** (حذف المصطلحات غير المرغوب بها).
+- **الفلاتر المتقدمة:** خيارات قابلة للتوسيع للبحث في **العنوان (Title)**، و**الرابط (URL)**، و**نص الصفحة (Body text)**، و**البدائل (`OR`)**، و**النطاقات الزمنية (Date ranges)**.
+- **معاينة الاستعلام المباشرة ومبدّل المحركات:** عرض فوري للاستعلام الناتج مع التبديل اللحظي بين **Google** و**Bing** و**DuckDuckGo**، وأزرار سريعة لـ **النسخ (Copy)** و**التعديل (Edit)** و**إعادة التعيين (Reset)** قبل فتح البحث.
+- **إعدادات قابلة للتخصيص وواجهة ثنائية اللغة:** اختيار **محرك البحث الافتراضي** عند التشغيل، والتبديل بين **تفضيل Google Chrome** أو **المتصفح الافتراضي للنظام**، وتغيير **المظهر** (*النظام*، *فاتح*، *داكن*)، و**اللغة** (*لغة النظام*، *English*، *العربية* مع دعم كامل لاتجاه RTL).
+- **يعمل 100% بدون إنترنت وبدون تتبع:** يعمل محلياً بالكامل دون الحاجة إلى حسابات أو أدوات تحليل أو أذونات إنترنت.
 
 ### ⬇️ التحميل
 - يمكنك تحميل أحدث إصدار (APK) من صفحة [الإصدارات](https://github.com/Obida444/Findly/releases/latest).
