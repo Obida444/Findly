@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable/findly_app_icon_1798650822327.jpg" width="140" height="140" alt="Findly Logo" />
+<img src="docs/branding/Logo.png" width="160" height="160" alt="Findly Logo" />
 
 # Findly
 
